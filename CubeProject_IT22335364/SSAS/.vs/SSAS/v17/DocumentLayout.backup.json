@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\DWBI Assighnment\\SSAS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9903B0B9-6F09-46BB-262E-E8B312FA0CED}|SSAS\\SSAS.dwproj|C:\\DWBI Assighnment\\SSAS\\SSAS\\Cube_Superstore.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{9903B0B9-6F09-46BB-262E-E8B312FA0CED}|SSAS\\SSAS.dwproj|solutionrelative:SSAS\\Cube_Superstore.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9903B0B9-6F09-46BB-262E-E8B312FA0CED}|SSAS\\SSAS.dwproj|C:\\DWBI Assighnment\\SSAS\\SSAS\\Dim Date.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{9903B0B9-6F09-46BB-262E-E8B312FA0CED}|SSAS\\SSAS.dwproj|solutionrelative:SSAS\\Dim Date.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9903B0B9-6F09-46BB-262E-E8B312FA0CED}|SSAS\\SSAS.dwproj|C:\\DWBI Assighnment\\SSAS\\SSAS\\Dim Product.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{9903B0B9-6F09-46BB-262E-E8B312FA0CED}|SSAS\\SSAS.dwproj|solutionrelative:SSAS\\Dim Product.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9903B0B9-6F09-46BB-262E-E8B312FA0CED}|SSAS\\SSAS.dwproj|C:\\DWBI Assighnment\\SSAS\\SSAS\\Dim Customer.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{9903B0B9-6F09-46BB-262E-E8B312FA0CED}|SSAS\\SSAS.dwproj|solutionrelative:SSAS\\Dim Customer.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9903B0B9-6F09-46BB-262E-E8B312FA0CED}|SSAS\\SSAS.dwproj|C:\\DWBI Assighnment\\SSAS\\SSAS\\Super Store DW.dsv||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{9903B0B9-6F09-46BB-262E-E8B312FA0CED}|SSAS\\SSAS.dwproj|solutionrelative:SSAS\\Super Store DW.dsv||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Cube_Superstore.cube [Design]",
+              "DocumentMoniker": "C:\\DWBI Assighnment\\SSAS\\SSAS\\Cube_Superstore.cube",
+              "RelativeDocumentMoniker": "SSAS\\Cube_Superstore.cube",
+              "ToolTip": "C:\\DWBI Assighnment\\SSAS\\SSAS\\Cube_Superstore.cube [Design]",
+              "RelativeToolTip": "SSAS\\Cube_Superstore.cube [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-05-02T00:06:15.791Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dim Date.dim [Design]",
+              "DocumentMoniker": "C:\\DWBI Assighnment\\SSAS\\SSAS\\Dim Date.dim",
+              "RelativeDocumentMoniker": "SSAS\\Dim Date.dim",
+              "ToolTip": "C:\\DWBI Assighnment\\SSAS\\SSAS\\Dim Date.dim [Design]",
+              "RelativeToolTip": "SSAS\\Dim Date.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-05-01T23:11:11.589Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dim Customer.dim [Design]",
+              "DocumentMoniker": "C:\\DWBI Assighnment\\SSAS\\SSAS\\Dim Customer.dim",
+              "RelativeDocumentMoniker": "SSAS\\Dim Customer.dim",
+              "ToolTip": "C:\\DWBI Assighnment\\SSAS\\SSAS\\Dim Customer.dim [Design]",
+              "RelativeToolTip": "SSAS\\Dim Customer.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-05-01T23:19:16.868Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dim Product.dim [Design]",
+              "DocumentMoniker": "C:\\DWBI Assighnment\\SSAS\\SSAS\\Dim Product.dim",
+              "RelativeDocumentMoniker": "SSAS\\Dim Product.dim",
+              "ToolTip": "C:\\DWBI Assighnment\\SSAS\\SSAS\\Dim Product.dim [Design]",
+              "RelativeToolTip": "SSAS\\Dim Product.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-05-01T23:10:18.595Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Super Store DW.dsv [Design]",
+              "DocumentMoniker": "C:\\DWBI Assighnment\\SSAS\\SSAS\\Super Store DW.dsv",
+              "RelativeDocumentMoniker": "SSAS\\Super Store DW.dsv",
+              "ToolTip": "C:\\DWBI Assighnment\\SSAS\\SSAS\\Super Store DW.dsv [Design]",
+              "RelativeToolTip": "SSAS\\Super Store DW.dsv [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-05-01T22:50:47.85Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
